@@ -8,7 +8,10 @@
  * @module
  */
 
-import type * as tasks from "../tasks.js";
+import type * as categories from "../categories.js";
+import type * as clothes from "../clothes.js";
+import type * as items from "../items.js";
+import type * as sections from "../sections.js";
 
 import type {
   ApiFromModules,
@@ -17,7 +20,10 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
-  tasks: typeof tasks;
+  categories: typeof categories;
+  clothes: typeof clothes;
+  items: typeof items;
+  sections: typeof sections;
 }>;
 
 /**

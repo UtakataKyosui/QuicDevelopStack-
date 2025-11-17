@@ -11,6 +11,12 @@ importers:
       '@clerk/clerk-react':
         specifier: ^5.55.0
         version: 5.55.0(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      '@conform-to/react':
+        specifier: ^1.13.3
+        version: 1.13.3(react@19.2.0)
+      '@conform-to/valibot':
+        specifier: ^1.13.3
+        version: 1.13.3(valibot@1.1.0(typescript@5.9.3))
       '@hookform/resolvers':
         specifier: ^5.2.2
         version: 5.2.2(react-hook-form@7.66.0(react@19.2.0))
@@ -146,6 +152,9 @@ importers:
       tailwind-merge:
         specifier: ^3.4.0
         version: 3.4.0
+      valibot:
+        specifier: ^1.1.0
+        version: 1.1.0(typescript@5.9.3)
       vaul:
         specifier: ^1.1.2
         version: 1.1.2(@types/react-dom@19.2.3(@types/react@19.2.4))(@types/react@19.2.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
@@ -259,6 +268,19 @@ packages:
         optional: true
       react-dom:
         optional: true
+
+  '@conform-to/dom@1.13.3':
+    resolution: {integrity: sha512-V4uNfUcx0cfuwnL/yNtjRvWxzwyNWhayBJXhRDBxEtiqBJiSEge6qeMN0xSUDbZezj5uAl13rzVQyf6FZXoOZQ==}
+
+  '@conform-to/react@1.13.3':
+    resolution: {integrity: sha512-3qLE52gLUKX9UBadto06mluqU+LS+S/oo/KXfCWJYhW2WxtZg87mG0c1kstPVBOOkocPzCCHN6Hjo4vwrGgiPg==}
+    peerDependencies:
+      react: '>=18'
+
+  '@conform-to/valibot@1.13.3':
+    resolution: {integrity: sha512-YLOPvMkAYLm26F7uEGPWD4vM388IVZsJpLDhLZOW8ZQ/jMb6jCV93syQAoLhgg62EaXM8y5bnn6dgoedupIS8g==}
+    peerDependencies:
+      valibot: '>= 0.32.0'
 
   '@date-fns/tz@1.4.1':
     resolution: {integrity: sha512-P5LUNhtbj6YfI3iJjw5EL9eUAG6OitD0W3fWQcpQjDRc/QIsL0tRNuO1PcDvPccWL1fSTXXdE1ds+l95DV/OFA==}
@@ -1907,6 +1929,14 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
+  valibot@1.1.0:
+    resolution: {integrity: sha512-Nk8lX30Qhu+9txPYTwM0cFlWLdPFsFr6LblzqIySfbZph9+BFsAHsNvHOymEviUepeIW6KFHzpX8TKhbptBXXw==}
+    peerDependencies:
+      typescript: '>=5'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
   vaul@1.1.2:
     resolution: {integrity: sha512-ZFkClGpWyI2WUQjdLJ/BaGuV6AVQiJ3uELGk3OYtP+B6yCO7Cmn9vPFXVJkRaGkOJu3m8bQMgtyzNHixULceQA==}
     peerDependencies:
@@ -1978,6 +2008,18 @@ snapshots:
     optionalDependencies:
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
+
+  '@conform-to/dom@1.13.3': {}
+
+  '@conform-to/react@1.13.3(react@19.2.0)':
+    dependencies:
+      '@conform-to/dom': 1.13.3
+      react: 19.2.0
+
+  '@conform-to/valibot@1.13.3(valibot@1.1.0(typescript@5.9.3))':
+    dependencies:
+      '@conform-to/dom': 1.13.3
+      valibot: 1.1.0(typescript@5.9.3)
 
   '@date-fns/tz@1.4.1': {}
 
@@ -3468,6 +3510,10 @@ snapshots:
   use-sync-external-store@1.6.0(react@19.2.0):
     dependencies:
       react: 19.2.0
+
+  valibot@1.1.0(typescript@5.9.3):
+    optionalDependencies:
+      typescript: 5.9.3
 
   vaul@1.1.2(@types/react-dom@19.2.3(@types/react@19.2.4))(@types/react@19.2.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0):
     dependencies:
